@@ -1,3 +1,5 @@
+![logo](./journal.jpg)
+
 Welcome to the DevLog wiki!
 
 ## Tech Stack
